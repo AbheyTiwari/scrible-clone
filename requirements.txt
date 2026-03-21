@@ -4,3 +4,4 @@ websocket
 pydantic
 sqlalchemy
 aiosqlite
+gunicorn
