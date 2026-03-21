@@ -1,7 +1,0 @@
-fastapi
-uvicorn[standard]
-websocket
-pydantic
-sqlalchemy
-aiosqlite
-gunicorn
